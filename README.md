@@ -267,6 +267,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2316-count-hills-and-valleys-in-an-array](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/2316-count-hills-and-valleys-in-an-array) |
 | [2319-longest-substring-of-one-repeating-character](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/2319-longest-substring-of-one-repeating-character) |
 | [2324-find-triangular-sum-of-an-array](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/2324-find-triangular-sum-of-an-array) |
+| [2342-minimum-average-difference](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/2342-minimum-average-difference) |
 | [2349-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/2349-check-if-there-is-a-valid-parentheses-string-path) |
 | [2356-largest-combination-with-bitwise-and-greater-than-zero](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/2356-largest-combination-with-bitwise-and-greater-than-zero) |
 | [2358-number-of-ways-to-split-array](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/2358-number-of-ways-to-split-array) |
@@ -2395,6 +2396,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2145-grid-game](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/2145-grid-game) |
 | [2229-maximum-fruits-harvested-after-at-most-k-steps](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/2229-maximum-fruits-harvested-after-at-most-k-steps) |
 | [2249-count-the-hidden-sequences](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/2249-count-the-hidden-sequences) |
+| [2342-minimum-average-difference](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/2342-minimum-average-difference) |
 | [2358-number-of-ways-to-split-array](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/2358-number-of-ways-to-split-array) |
 | [2394-count-subarrays-with-score-less-than-k](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/2394-count-subarrays-with-score-less-than-k) |
 | [2465-shifting-letters-ii](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/2465-shifting-letters-ii) |
