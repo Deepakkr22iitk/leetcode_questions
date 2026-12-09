@@ -274,6 +274,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2375-minimum-obstacle-removal-to-reach-corner](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/2375-minimum-obstacle-removal-to-reach-corner) |
 | [2387-partition-array-such-that-maximum-difference-is-k](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/2387-partition-array-such-that-maximum-difference-is-k) |
 | [2392-successful-pairs-of-spells-and-potions](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/2392-successful-pairs-of-spells-and-potions) |
+| [2393-match-substring-after-replacement](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/2393-match-substring-after-replacement) |
 | [2394-count-subarrays-with-score-less-than-k](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/2394-count-subarrays-with-score-less-than-k) |
 | [2411-spiral-matrix-iv](https://github.com/Deepakkr22iitk/leetcode_daily/tree/master/2411-spiral-matrix-iv) |
 | [2418-minimum-sum-of-squared-difference](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/2418-minimum-sum-of-squared-difference) |
@@ -658,6 +659,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2306-create-binary-tree-from-descriptions](https://github.com/Deepakkr22iitk/leetcode_daily/tree/master/2306-create-binary-tree-from-descriptions) |
 | [2308-divide-array-into-equal-pairs](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/2308-divide-array-into-equal-pairs) |
 | [2356-largest-combination-with-bitwise-and-greater-than-zero](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/2356-largest-combination-with-bitwise-and-greater-than-zero) |
+| [2393-match-substring-after-replacement](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/2393-match-substring-after-replacement) |
 | [2429-design-a-food-rating-system](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/2429-design-a-food-rating-system) |
 | [2434-design-a-number-container-system](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/2434-design-a-number-container-system) |
 | [2448-count-number-of-bad-pairs](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/2448-count-number-of-bad-pairs) |
@@ -1328,6 +1330,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2319-longest-substring-of-one-repeating-character](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/2319-longest-substring-of-one-repeating-character) |
 | [2346-largest-3-same-digit-number-in-string](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/2346-largest-3-same-digit-number-in-string) |
 | [2361-calculate-digit-sum-of-a-string](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/2361-calculate-digit-sum-of-a-string) |
+| [2393-match-substring-after-replacement](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/2393-match-substring-after-replacement) |
 | [2395-longest-binary-subsequence-less-than-or-equal-to-k](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/2395-longest-binary-subsequence-less-than-or-equal-to-k) |
 | [2414-move-pieces-to-obtain-a-string](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/2414-move-pieces-to-obtain-a-string) |
 | [2429-design-a-food-rating-system](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/2429-design-a-food-rating-system) |
@@ -2504,6 +2507,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1524-string-matching-in-an-array](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/1524-string-matching-in-an-array) |
 | [1566-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/1566-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence) |
 | [2292-counting-words-with-a-given-prefix](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/2292-counting-words-with-a-given-prefix) |
+| [2393-match-substring-after-replacement](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/2393-match-substring-after-replacement) |
 | [3309-count-prefix-and-suffix-pairs-i](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/3309-count-prefix-and-suffix-pairs-i) |
 | [3770-lexicographically-smallest-generated-string](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/3770-lexicographically-smallest-generated-string) |
 ## Hash Function
