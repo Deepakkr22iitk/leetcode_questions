@@ -577,6 +577,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [4037-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4037-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 | [4242-sum-of-gcd-of-formed-pairs](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4242-sum-of-gcd-of-formed-pairs) |
 | [4264-first-matching-character-from-both-ends](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4264-first-matching-character-from-both-ends) |
+| [4346-subsequence-after-one-replacement](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4346-subsequence-after-one-replacement) |
 ## Hash Table
 |  |
 | ------- |
@@ -1416,6 +1417,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [4209-palindromic-path-queries-in-a-tree](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4209-palindromic-path-queries-in-a-tree) |
 | [4216-weighted-word-mapping](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4216-weighted-word-mapping) |
 | [4264-first-matching-character-from-both-ends](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4264-first-matching-character-from-both-ends) |
+| [4346-subsequence-after-one-replacement](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4346-subsequence-after-one-replacement) |
 ## Stack
 |  |
 | ------- |
