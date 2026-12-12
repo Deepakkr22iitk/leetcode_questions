@@ -504,6 +504,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [4075-count-subarrays-with-majority-element-ii](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4075-count-subarrays-with-majority-element-ii) |
 | [4078-maximum-alternating-sum-of-squares](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4078-maximum-alternating-sum-of-squares) |
 | [4080-smallest-missing-multiple-of-k](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4080-smallest-missing-multiple-of-k) |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 | [4105-smallest-unique-subarray](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4105-smallest-unique-subarray) |
 | [4107-find-missing-elements](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4107-find-missing-elements) |
 | [4115-minimum-distance-between-three-equal-elements-i](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4115-minimum-distance-between-three-equal-elements-i) |
@@ -972,6 +973,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3967-earliest-finish-time-for-land-and-water-rides-ii](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/3967-earliest-finish-time-for-land-and-water-rides-ii) |
 | [3982-maximum-walls-destroyed-by-robots](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/3982-maximum-walls-destroyed-by-robots) |
 | [4078-maximum-alternating-sum-of-squares](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4078-maximum-alternating-sum-of-squares) |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 | [4107-find-missing-elements](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4107-find-missing-elements) |
 | [4242-sum-of-gcd-of-formed-pairs](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4242-sum-of-gcd-of-formed-pairs) |
 | [4257-sum-of-sortable-integers](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4257-sum-of-sortable-integers) |
@@ -1148,6 +1150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [4007-maximum-total-subarray-value-ii](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4007-maximum-total-subarray-value-ii) |
 | [4078-maximum-alternating-sum-of-squares](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4078-maximum-alternating-sum-of-squares) |
 | [4084-maximize-sum-of-squares-of-digits](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4084-maximize-sum-of-squares-of-digits) |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 | [4147-minimum-cost-to-acquire-required-items](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4147-minimum-cost-to-acquire-required-items) |
 ## Linked List
 |  |
@@ -1603,6 +1606,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3995-gcd-of-odd-and-even-sums](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/3995-gcd-of-odd-and-even-sums) |
 | [4057-total-waviness-of-numbers-in-range-i](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4057-total-waviness-of-numbers-in-range-i) |
 | [4084-maximize-sum-of-squares-of-digits](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4084-maximize-sum-of-squares-of-digits) |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 | [4116-minimum-moves-to-equal-array-elements-iii](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4116-minimum-moves-to-equal-array-elements-iii) |
 | [4128-total-waviness-of-numbers-in-range-ii](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4128-total-waviness-of-numbers-in-range-ii) |
 | [4135-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4135-concatenate-non-zero-digits-and-multiply-by-sum-i) |
