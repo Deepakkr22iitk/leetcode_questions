@@ -1312,6 +1312,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1915-check-if-one-string-swap-can-make-strings-equal](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/1915-check-if-one-string-swap-can-make-strings-equal) |
 | [1923-sentence-similarity-iii](https://github.com/Deepakkr22iitk/leetcode_daily/tree/master/1923-sentence-similarity-iii) |
 | [1934-evaluate-the-bracket-pairs-of-a-string](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/1934-evaluate-the-bracket-pairs-of-a-string) |
+| [1954-replace-all-digits-with-characters](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/1954-replace-all-digits-with-characters) |
 | [2001-jump-game-vii](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/2001-jump-game-vii) |
 | [2017-minimum-number-of-flips-to-make-the-binary-string-alternating](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/2017-minimum-number-of-flips-to-make-the-binary-string-alternating) |
 | [2021-remove-all-occurrences-of-a-substring](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/2021-remove-all-occurrences-of-a-substring) |
