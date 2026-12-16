@@ -2809,4 +2809,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1203-print-in-order](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/1203-print-in-order) |
+| [1316-fizz-buzz-multithreaded](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/1316-fizz-buzz-multithreaded) |
 <!---LeetCode Topics End-->
