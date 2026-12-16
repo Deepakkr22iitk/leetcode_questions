@@ -505,6 +505,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [4075-count-subarrays-with-majority-element-ii](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4075-count-subarrays-with-majority-element-ii) |
 | [4078-maximum-alternating-sum-of-squares](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4078-maximum-alternating-sum-of-squares) |
 | [4080-smallest-missing-multiple-of-k](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4080-smallest-missing-multiple-of-k) |
+| [4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 | [4105-smallest-unique-subarray](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4105-smallest-unique-subarray) |
 | [4107-find-missing-elements](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4107-find-missing-elements) |
@@ -2175,6 +2176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3982-maximum-walls-destroyed-by-robots](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/3982-maximum-walls-destroyed-by-robots) |
 | [4041-climbing-stairs-ii](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4041-climbing-stairs-ii) |
 | [4057-total-waviness-of-numbers-in-range-i](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4057-total-waviness-of-numbers-in-range-i) |
+| [4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [4128-total-waviness-of-numbers-in-range-ii](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4128-total-waviness-of-numbers-in-range-ii) |
 | [4205-minimum-xor-path-in-a-grid](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4205-minimum-xor-path-in-a-grid) |
 ## Shortest Path
