@@ -517,6 +517,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [4205-minimum-xor-path-in-a-grid](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4205-minimum-xor-path-in-a-grid) |
 | [4209-palindromic-path-queries-in-a-tree](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4209-palindromic-path-queries-in-a-tree) |
 | [4216-weighted-word-mapping](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4216-weighted-word-mapping) |
+| [4230-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4230-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [4242-sum-of-gcd-of-formed-pairs](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4242-sum-of-gcd-of-formed-pairs) |
 | [4256-construct-uniform-parity-array-i](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4256-construct-uniform-parity-array-i) |
 | [4257-sum-of-sortable-integers](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4257-sum-of-sortable-integers) |
@@ -2639,6 +2640,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [4037-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4037-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 | [4055-longest-balanced-substring-i](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4055-longest-balanced-substring-i) |
 | [4057-total-waviness-of-numbers-in-range-i](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4057-total-waviness-of-numbers-in-range-i) |
+| [4230-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4230-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [4257-sum-of-sortable-integers](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4257-sum-of-sortable-integers) |
 ## Monotonic Queue
 |  |
