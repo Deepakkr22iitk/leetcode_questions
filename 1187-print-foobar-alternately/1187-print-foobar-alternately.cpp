@@ -1,10 +1,9 @@
 class FooBar {
 private:
     int n;
-
-public:
     std::mutex m;
     std::condition_variable cv;
+public:
     int turn;
     FooBar(int n) {
         this->n = n;
