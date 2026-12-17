@@ -15,7 +15,7 @@ public:
         
         for (int i = 0; i < n; i++) {
             std::unique_lock<std::mutex> lock(m);
-            while(turn != 0)
+            while(turn == 1)
             {
                 cv.wait(lock);
             }
@@ -30,7 +30,7 @@ public:
         
         for (int i = 0; i < n; i++) {
             std::unique_lock<std::mutex> lock(m);
-            while(turn != 1)
+            while(turn == 0)
             {
                 cv.wait(lock);
             }
