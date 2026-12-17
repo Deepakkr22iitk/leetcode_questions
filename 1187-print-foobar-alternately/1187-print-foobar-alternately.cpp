@@ -21,8 +21,7 @@ public:
             }
         	// printFoo() outputs "foo". Do not change or remove this line.
         	printFoo();
-            turn++;
-            turn%=2;
+            turn=1;
             cv.notify_all();
         }
     }
@@ -37,8 +36,7 @@ public:
             }
         	// printBar() outputs "bar". Do not change or remove this line.
         	printBar();
-            turn++;
-            turn%=2;
+            turn=0;
             cv.notify_all();
         }
     }
