@@ -444,6 +444,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3747-maximum-difference-between-adjacent-elements-in-a-circular-array](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/3747-maximum-difference-between-adjacent-elements-in-a-circular-array) |
 | [3750-closest-equal-element-queries](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/3750-closest-equal-element-queries) |
 | [3763-separate-squares-i](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/3763-separate-squares-i) |
+| [3765-minimum-cost-to-divide-array-into-subarrays](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/3765-minimum-cost-to-divide-array-into-subarrays) |
 | [3772-minimum-pair-removal-to-sort-array-ii](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/3772-minimum-pair-removal-to-sort-array-ii) |
 | [3773-minimum-pair-removal-to-sort-array-i](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/3773-minimum-pair-removal-to-sort-array-i) |
 | [3781-maximize-the-distance-between-points-on-a-square](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/3781-maximize-the-distance-between-points-on-a-square) |
@@ -2160,6 +2161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3717-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/3717-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3733-length-of-longest-v-shaped-diagonal-segment](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/3733-length-of-longest-v-shaped-diagonal-segment) |
 | [3742-maximum-number-of-items-from-sale-i](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/3742-maximum-number-of-items-from-sale-i) |
+| [3765-minimum-cost-to-divide-array-into-subarrays](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/3765-minimum-cost-to-divide-array-into-subarrays) |
 | [3831-find-x-value-of-array-i](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/3831-find-x-value-of-array-i) |
 | [3835-count-partitions-with-max-min-difference-at-most-k](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/3835-count-partitions-with-max-min-difference-at-most-k) |
 | [3842-number-of-ways-to-assign-edge-weights-ii](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/3842-number-of-ways-to-assign-edge-weights-ii) |
@@ -2446,6 +2448,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3647-zero-array-transformation-iii](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/3647-zero-array-transformation-iii) |
 | [3653-maximum-subarray-sum-with-length-divisible-by-k](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/3653-maximum-subarray-sum-with-length-divisible-by-k) |
 | [3704-count-partitions-with-even-sum-difference](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/3704-count-partitions-with-even-sum-difference) |
+| [3765-minimum-cost-to-divide-array-into-subarrays](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/3765-minimum-cost-to-divide-array-into-subarrays) |
 | [3789-maximize-subarrays-after-removing-one-conflicting-pair](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/3789-maximize-subarrays-after-removing-one-conflicting-pair) |
 | [3794-find-the-minimum-amount-of-time-to-brew-potions](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/3794-find-the-minimum-amount-of-time-to-brew-potions) |
 | [3835-count-partitions-with-max-min-difference-at-most-k](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/3835-count-partitions-with-max-min-difference-at-most-k) |
@@ -2818,4 +2821,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1216-print-zero-even-odd](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/1216-print-zero-even-odd) |
 | [1316-fizz-buzz-multithreaded](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/1316-fizz-buzz-multithreaded) |
 | [1340-the-dining-philosophers](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/1340-the-dining-philosophers) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3765-minimum-cost-to-divide-array-into-subarrays](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/3765-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
