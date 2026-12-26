@@ -519,6 +519,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [4184-minimum-operations-to-sort-a-permutation](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4184-minimum-operations-to-sort-a-permutation) |
 | [4205-minimum-xor-path-in-a-grid](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4205-minimum-xor-path-in-a-grid) |
 | [4209-palindromic-path-queries-in-a-tree](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4209-palindromic-path-queries-in-a-tree) |
+| [4212-toggle-light-bulbs](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4212-toggle-light-bulbs) |
 | [4216-weighted-word-mapping](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4216-weighted-word-mapping) |
 | [4230-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4230-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [4242-sum-of-gcd-of-formed-pairs](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4242-sum-of-gcd-of-formed-pairs) |
@@ -766,6 +767,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [4115-minimum-distance-between-three-equal-elements-i](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4115-minimum-distance-between-three-equal-elements-i) |
 | [4119-minimum-distance-between-three-equal-elements-ii](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4119-minimum-distance-between-three-equal-elements-ii) |
 | [4139-minimum-absolute-distance-between-mirror-pairs](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4139-minimum-absolute-distance-between-mirror-pairs) |
+| [4212-toggle-light-bulbs](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4212-toggle-light-bulbs) |
 ## Binary Search
 |  |
 | ------- |
@@ -985,6 +987,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [4078-maximum-alternating-sum-of-squares](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4078-maximum-alternating-sum-of-squares) |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 | [4107-find-missing-elements](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4107-find-missing-elements) |
+| [4212-toggle-light-bulbs](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4212-toggle-light-bulbs) |
 | [4242-sum-of-gcd-of-formed-pairs](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4242-sum-of-gcd-of-formed-pairs) |
 | [4257-sum-of-sortable-integers](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4257-sum-of-sortable-integers) |
 ## Bit Manipulation
@@ -1238,6 +1241,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3931-process-string-with-special-operations-i](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/3931-process-string-with-special-operations-i) |
 | [3939-process-string-with-special-operations-ii](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/3939-process-string-with-special-operations-ii) |
 | [3974-xor-after-range-multiplication-queries-i](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/3974-xor-after-range-multiplication-queries-i) |
+| [4212-toggle-light-bulbs](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4212-toggle-light-bulbs) |
 | [4216-weighted-word-mapping](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4216-weighted-word-mapping) |
 | [4242-sum-of-gcd-of-formed-pairs](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4242-sum-of-gcd-of-formed-pairs) |
 ## String
