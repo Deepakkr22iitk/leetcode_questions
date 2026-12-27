@@ -1244,6 +1244,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [4212-toggle-light-bulbs](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4212-toggle-light-bulbs) |
 | [4216-weighted-word-mapping](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4216-weighted-word-mapping) |
 | [4242-sum-of-gcd-of-formed-pairs](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4242-sum-of-gcd-of-formed-pairs) |
+| [4275-traffic-signal-color](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4275-traffic-signal-color) |
 ## String
 |  |
 | ------- |
@@ -1441,6 +1442,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [4209-palindromic-path-queries-in-a-tree](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4209-palindromic-path-queries-in-a-tree) |
 | [4216-weighted-word-mapping](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4216-weighted-word-mapping) |
 | [4264-first-matching-character-from-both-ends](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4264-first-matching-character-from-both-ends) |
+| [4275-traffic-signal-color](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4275-traffic-signal-color) |
 | [4346-subsequence-after-one-replacement](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4346-subsequence-after-one-replacement) |
 ## Stack
 |  |
@@ -1644,6 +1646,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [4256-construct-uniform-parity-array-i](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4256-construct-uniform-parity-array-i) |
 | [4257-sum-of-sortable-integers](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4257-sum-of-sortable-integers) |
 | [4258-construct-uniform-parity-array-ii](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4258-construct-uniform-parity-array-ii) |
+| [4275-traffic-signal-color](https://github.com/Deepakkr22iitk/leetcode_questions/tree/master/4275-traffic-signal-color) |
 ## Recursion
 |  |
 | ------- |
